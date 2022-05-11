@@ -12,6 +12,7 @@ Lo sprint backlog si può trovare nella repository
 * Burndown chart???
 * Valutare le tasks
 * Decidere il tipo di workflow per la repository
+* Usiamo google sheets?
 
 ## Sprint Planning
 
