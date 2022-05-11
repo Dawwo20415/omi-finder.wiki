@@ -9,4 +9,4 @@ This is a list of all the contributors to this repository wwith a link to their 
 
 # Sprints
 
-* [Sprint #1](/)
+* [Sprint #1](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-1)
