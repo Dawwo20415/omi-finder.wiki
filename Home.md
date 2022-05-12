@@ -7,7 +7,7 @@ This is a list of all the contributors to this repository with a link to their g
 * [Elia Tomaselli](https://github.com/Elia-Tomaselli) [209613];
 * [Simone Pugliese](https://github.com/PyQio) [209036];
 
-# Sprints
+# Links
 
 * [Sezione Generale](https://github.com/Dawwo20415/omi-finder/wiki/Sezione-generale)
 * [Sprint #1](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-1)
