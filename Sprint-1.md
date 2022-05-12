@@ -1,8 +1,27 @@
-# Sprint #1
+# Goal
 
-**Goal of the Sprint**: ???
+Inserire breve descrizione del goal dello sprint
 
-Lo sprint backlog si può trovare nella repository
+# Sprint Planning
+
+Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
+tabella e burndown chart
+
+# Test cases
+
+Inserire link allo spreadsheet dei test cases per lo sprint
+
+# Sprint review
+
+Commentare aspetti rilevanti del meeting: demo e discussione successiva
+
+# Product backlog refinement
+
+Commentare aspetti rilevanti del meeting e variazioni al product backlog
+
+# Sprint retrospective
+
+Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
 
 ## To do:
 * Stimare gli **story points**
@@ -13,23 +32,3 @@ Lo sprint backlog si può trovare nella repository
 * Valutare le tasks
 * Decidere il tipo di workflow per la repository
 * Usiamo google sheets?
-
-## Sprint Planning
-
-[In Progress]
-
-## Daily Scrums
-
-[In Progress]
-
-## Sprint Review
-
-[To be done]
-
-## Product Backlog Refinment
-
-[To be done]
-
-## Sprint Retrospective
-
-[To be done]
