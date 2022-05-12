@@ -9,4 +9,7 @@ This is a list of all the contributors to this repository with a link to their g
 
 # Sprints
 
+* [Sezione Generale](https://github.com/Dawwo20415/omi-finder/wiki/Sezione-generale)
 * [Sprint #1](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-1)
+* [Sprint #2](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-2)
+* [Sezione Finale](https://github.com/Dawwo20415/omi-finder/wiki/Sezione-finale)
