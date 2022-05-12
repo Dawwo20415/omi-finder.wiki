@@ -9,7 +9,7 @@ Evitare “Master only strategy”
 
 # Product backlog
 
-* [Milestone #4](https://docs.google.com/document/d/1JLgl3__K1w98Frt0xnlVLYyw7UAMJ4FF_z7Mb1JKSFk/edit#heading=h.iw5x5wnqtw7c)
+[Milestone #4](https://docs.google.com/document/d/1JLgl3__K1w98Frt0xnlVLYyw7UAMJ4FF_z7Mb1JKSFk/edit#heading=h.iw5x5wnqtw7c)
 
 # Definizione di "Done"
 
