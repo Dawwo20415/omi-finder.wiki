@@ -1,6 +1,6 @@
 # Contributors
 
-This is a list of all the contributors to this repository wwith a link to their github account:
+This is a list of all the contributors to this repository with a link to their github account:
 
 * [Davide Mongera](https://github.com/Dawwo20415) [209273];
 * [Marco Conti](https://github.com/Marco95conti) [182438];
