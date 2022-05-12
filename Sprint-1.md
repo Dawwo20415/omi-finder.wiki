@@ -1,6 +1,6 @@
 # Goal
 
-Inserire breve descrizione del goal dello sprint
+L'obiettivo del primo sprint sarà quello di avere il Frontend completo (esclusa la parte relativa alla mappa), il Database MongoDB operativo tramite Heroku con i dati delle zone OMI, il servizio di registrazione e autenticazione funzionante, e una volta fatto questo si procederà alla realizzazione dell'API vera e propria fino alla fine dello sprint.
 
 # Sprint Planning
 
