@@ -8,4 +8,6 @@ In caso si voglia usare la propria codebase seguire il link nella sezione _**pre
 
 ### Considerazioni
 
-Bisogna stare attenti che Heroku **_non supporta_** un programma node js che non parta dalla **root** della repository. Quindi il root della repository deve sempre contenere `package.json` e il `Procfile`. se si vuole poi avere la repo più ordinata, questi file devono fare riferimento a source code in **subdirectories specificate**. 
+Bisogna stare attenti che Heroku **_non supporta_** un programma node js che non parta dalla **root** della repository. Quindi il root della repository deve sempre contenere `package.json` e il `Procfile`. se si vuole poi avere la repo più ordinata, questi file devono fare riferimento a source code in **subdirectories specificate**.
+
+Per maggiori approfondimenti basta cercare sulla documentazione/tutorial [ufficiale](https://devcenter.heroku.com/) di heroku. 
