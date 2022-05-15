@@ -1,4 +1,4 @@
-Questa pagina ha tutte le informazioni su come utilizzare heroku, collegarlo alla propria repository locale, ed altre informazioni
+Questa pagina ha tutte le informazioni su come utilizzare heroku, collegarlo alla propria repository locale, ed altre informazioni. Il nostro team su heroku si chiama `omi-finder` e l'applicazione che stiamo utilizzando a cui bisogna collegarsi si chiama `omi-finder-v1` dato che senza il v1 non era disponibile. 
 
 ### Collegare la repo locale
 
