@@ -18,3 +18,7 @@ Lo scopo generale di questo progetto è quello di sviluppare una piattaforma (de
 * [Sprint #1](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-1)
 * [Sprint #2](https://github.com/Dawwo20415/omi-finder/wiki/Sprint-2)
 * [Sezione Finale](https://github.com/Dawwo20415/omi-finder/wiki/Sezione-finale)
+
+# Argomenti
+
+* [Heroku](https://github.com/Dawwo20415/omi-finder/wiki/heroku)
