@@ -47,7 +47,7 @@ Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
 # Sprint retrospective
 
-Nel seguente sprint ci si è concentrati sul realizzare uno scheletro funzionante dell'applicazione, mentre per il successivo sprint verranno raffinate le parti che sono state realizzate nello sprint corrente. Se avanza tempo verrà introdotta anche la sezione relativa alla mappa sul sito web. Probabilmente viste le diverse tematiche del progetto (Database, Frontend, Backend e login/registrazione) è conveniente che diverse persone si occupino di diverse tematiche.
+Nel seguente sprint ci siamo concentrati sul realizzare uno scheletro funzionante dell'applicazione, mentre per il successivo sprint verranno raffinate le parti che sono state realizzate nello sprint corrente. Se avanza tempo verrà introdotta anche la sezione relativa alla mappa sul sito web. Probabilmente viste le diverse tematiche del progetto (Database, Frontend, Backend e login/registrazione) è conveniente che diverse persone si occupino di diverse tematiche.
 
 * Commento di Davide:
 * Commento di Elia: ho lavorato sul setup del Database MongoDB, Heroku, e sulla realizzazione del Frontend. Il frontend è funzionante, è stato usato React.js con TypeScript e Sass, manca solamente il collegamento con il backend. L'unica sezione parte mancante è la mappa.
