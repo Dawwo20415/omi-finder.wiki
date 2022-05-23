@@ -1,15 +1,16 @@
 # Goal
 
-L'obiettivo del primo sprint sarà quello di avere il Frontend completo (esclusa la parte relativa alla mappa), il Database MongoDB operativo tramite Heroku con i dati delle zone OMI, il servizio di registrazione e autenticazione funzionante, e una volta fatto questo si procederà alla realizzazione dell'API vera e propria fino alla fine dello sprint.
+L'obiettivo del primo sprint sarà quello di avere il Frontend completo (esclusa la parte relativa alla mappa), il Database MongoDB operativo tramite Heroku con i dati delle zone OMI, il servizio di registrazione e autenticazione funzionante, e l'API per ottenere le diverse zone OMI.
 
 # Sprint Planning
 
-Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
-tabella e burndown chart
+Il progetto è suddivisibile in diverse tematiche che verranno prese in considerazione singolarmente durante lo sprint. Le tematiche sono principalmente il Database, il Frontend, il servizio di registrazione e di autenticazione e l'API vera e propria. La prima cosa che andrà fatta per cominciare a lavorare sarà la creazione del database e il setup con Heroku. Successivamente si può procedere con le restanti attività.
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2004152103)
+[Burndown Chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2016195119)
 
 # Test cases
 
-Inserire link allo spreadsheet dei test cases per lo sprint
+Andavano fatti test cases??????
 
 # Sprint review
 
@@ -24,11 +25,4 @@ Commentare aspetti rilevanti del meeting e variazioni al product backlog
 Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
 
 ## To do:
-* Stimare gli **story points**
-* Definire le DoD per le user stories
-* Stipulare il "Goal of the Sprint"
-* Disporre le **Tasks** dalle User Stories
 * Burndown chart???
-* Valutare le tasks
-* Decidere il tipo di workflow per la repository
-* Usiamo google sheets?
