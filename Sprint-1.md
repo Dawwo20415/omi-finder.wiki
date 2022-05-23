@@ -5,8 +5,8 @@ L'obiettivo del primo sprint sarà quello di avere il Frontend completo (esclusa
 # Sprint Planning
 
 Il progetto è suddivisibile in diverse tematiche che verranno prese in considerazione singolarmente durante lo sprint. Le tematiche sono principalmente il Database, il Frontend, il servizio di registrazione e di autenticazione e l'API vera e propria. La prima cosa che andrà fatta per cominciare a lavorare sarà la creazione del database e il setup con Heroku. Successivamente si può procedere con le restanti attività.
-[Sprint Backlog](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2004152103)
-[Burndown Chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2016195119)
+* [Sprint Backlog](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2004152103)
+* [Burndown Chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2016195119)
 
 # Test cases
 
@@ -22,7 +22,5 @@ Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
 # Sprint retrospective
 
+Nel seguente sprint ci si concentrerà sul realizzare uno scheletro funzionante della applicazione. Mentre per i successivi sprint verranno raffinate le parti che saranno realizzate in questo sprint. Se avanza tempo verrà introdotta anche la sezione relativa alla mappa sul sito web. Probabilmente viste le diverse tematiche del progetto (Database, Frontend, Backend e login/registrazione) è conveniente che diverse persone si occupino di diverse tematiche.
 Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
-
-## To do:
-* Burndown chart???
