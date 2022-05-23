@@ -22,5 +22,5 @@ Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
 # Sprint retrospective
 
-Nel seguente sprint ci si concentrerà sul realizzare uno scheletro funzionante della applicazione. Mentre per i successivi sprint verranno raffinate le parti che saranno realizzate in questo sprint. Se avanza tempo verrà introdotta anche la sezione relativa alla mappa sul sito web. Probabilmente viste le diverse tematiche del progetto (Database, Frontend, Backend e login/registrazione) è conveniente che diverse persone si occupino di diverse tematiche.
+Nel seguente sprint ci si è concentrati sul realizzare uno scheletro funzionante della applicazione, mentre per il successivo sprint verranno raffinate le parti che sono state realizzate. Se avanza tempo verrà introdotta anche la sezione relativa alla mappa sul sito web. Probabilmente viste le diverse tematiche del progetto (Database, Frontend, Backend e login/registrazione) è conveniente che diverse persone si occupino di diverse tematiche.
 Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
