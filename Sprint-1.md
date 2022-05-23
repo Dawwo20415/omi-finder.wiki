@@ -51,5 +51,5 @@ Nel seguente sprint ci siamo concentrati sul realizzare uno scheletro funzionant
 
 * Commento di Davide:
 * Commento di Elia: ho lavorato sul setup del Database MongoDB, Heroku, e sulla realizzazione del Frontend. Il frontend è funzionante, è stato usato React.js con TypeScript e Sass, manca solamente il collegamento con il backend. L'unica sezione parte mancante è la mappa.
-* Commento di Marco:
+* Commento di Marco: mi sono concentrato sull'inserimento delle 27245 zone all'interno del Database MongoDB. Il programma di conversione dei dati è quasi completo ma necessita ancora di qualche ritocco.
 * Commento di Simone:
