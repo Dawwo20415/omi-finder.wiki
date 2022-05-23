@@ -18,7 +18,7 @@ Commentare aspetti rilevanti del meeting: demo e discussione successiva
 
 # Product backlog refinement
 
-Commentare aspetti rilevanti del meeting e variazioni al product backlog
+Nel secondo sprint verranno introdotti alcuni nuovi task fondamentali per raggiungere l'obiettivo del progetto. I diversi task sono: l'introduzione del servizio di pagamento tramite Stripe, l'identificazione della zona OMI a partire da coordinate e la geolocalizzazione con Google Maps a partire da indirizzi, la gestione del cambiamento password e il controllo di credenziali uniche quando viene effettuata la registrazione, la creazione della documentazione, e opzionalmente la pagina web della mappa.
 
 # Sprint retrospective
 
