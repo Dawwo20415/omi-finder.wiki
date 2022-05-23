@@ -4,21 +4,17 @@ L'obiettivo del primo sprint sarà quello di avere il Frontend completo (esclusa
 
 # Sprint Planning
 
-Il progetto è suddivisibile in diverse tematiche che verranno prese in considerazione singolarmente durante lo sprint. Le tematiche sono principalmente il Database, il Frontend, il servizio di registrazione e di autenticazione e l'API vera e propria. Inizialmente, sarà necessaria la creazione del database e il setup con Heroku, per permettere a tutto il team di lavorare in autonomia alle proprie task. Successivamente, si procederà con le restanti attività.
+Il progetto è suddivisibile in diverse tematiche che verranno prese in considerazione singolarmente durante lo sprint. Le tematiche sono principalmente il Database, il Frontend, il servizio di registrazione e di autenticazione e l'API vera e propria. Inizialmente, sarà necessaria la creazione del database e il setup con Heroku, per permettere a tutto il team di lavorare in autonomia alle proprie task. Successivamente, si procederà con le restanti attività. In questo meeting abbiamo deciso su quali task lavorare durante questo sprint, nonostante la decisione di prendere in considerazione la maggior parte delle task nel backlog originale, con alcuni di noi nuovi a queste infrastrutture ci danno l’idea di essere abbastanza generiche, con il pensiero di aggiungerne se necessario per il prossimo sprint ne ne assegniamo comunque in questa quantità. Miglioreremo la precisione nella selezione dei nostri budget nel prossimo sprint.
 * [Sprint Backlog](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2004152103)
 * [Burndown Chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=2016195119)
 
-# Test cases
-
-Andavano fatti test cases??????
-
 # Sprint review
 
-Nel seguente sprint ci siamo concentrati sul realizzare uno scheletro funzionante dell'applicazione. Per il momento ci sono ancora delle piccole parti che non sono state rifinite (autenticazione, comunicazione tra Frontend e il resto del progetto, riempimento dati Database...) e che hanno bisogno di altro tempo per venire realizzate. Tutto questo verrà fatto nel secondo sprint, assieme a tutte le altre feature mancanti del progetto che si possono vedere qua sotto. In ogni caso l'obiettivo dello sprint è stato raggiunto ragionevolmente e si può proseguire a migliorare il progetto nel secondo sprint.
+Nel seguente sprint ci siamo concentrati sul realizzare uno scheletro funzionante dell'applicazione. Per il momento ci sono ancora delle piccole parti che non sono state rifinite (autenticazione, comunicazione tra Frontend e il resto del progetto, riempimento dati Database...) e che hanno bisogno di altro tempo per venire realizzate. Tutto questo verrà fatto nel secondo sprint, assieme a tutte le altre feature mancanti del progetto che si possono vedere qua sotto. In ogni caso l'obiettivo dello sprint è stato raggiunto ragionevolmente e si può proseguire a migliorare il progetto nel secondo sprint. Nonostante i vari frammenti non siano collegati tra loro, individualmente sono molto avanti verso il loro completamento. In una applicazione lineare come questa ci è sembrata la procedura migliore. Non ha fruttato al livello che volevamo ma non ci ha deluso, vedendo il progresso fatto.
 
 # Product backlog refinement
 
-Nel secondo sprint verranno introdotti alcuni nuovi task fondamentali per raggiungere l'obiettivo del progetto. I diversi task sono: l'introduzione del servizio di pagamento tramite Stripe, l'identificazione della zona OMI a partire da coordinate e la geolocalizzazione con Google Maps a partire da indirizzi, la gestione del cambiamento password e il controllo di credenziali uniche quando viene effettuata la registrazione, la creazione della documentazione, e opzionalmente la pagina web della mappa.
+Nel secondo sprint verranno considerati i task fondamentali per raggiungere l'obiettivo del progetto che avevamo già delineato alla prima stesura del backlog. Data l’esperienza del primo sprint, è chiaro che però molti di essi sono troppo generici e devono essere spezzati, ora che abbiamo più esperienza con l’infrastruttura su cui stiamo lavorando dovremo essere in grado di farlo. Questo però richiede rivisitare le sezioni di ogni membro del team da parte del gruppo, per avere feedback su cosa sarà necessario per collegare tutti i componenti. Tale processo sarà parte integrante del planning del secondo sprint. Tra questi elementi, alcuni di nota sono lo streamlining dell’implementazione di mongoose, che al momento è, seppur funzionante, disordinata e convoluta.
 
 # Sprint retrospective
 
