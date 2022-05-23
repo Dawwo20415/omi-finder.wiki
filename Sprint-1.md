@@ -27,4 +27,4 @@ Nel seguente sprint ci siamo concentrati sul realizzare uno scheletro funzionant
 * Commento di Davide:
 * Commento di Elia: ho lavorato sul setup del Database MongoDB, Heroku, e sulla realizzazione del Frontend. Il frontend è funzionante, è stato usato React.js con TypeScript e Sass, manca solamente il collegamento con il backend. L'unica sezione parte mancante è la mappa.
 * Commento di Marco: mi sono concentrato sull'inserimento delle 27245 zone all'interno del Database MongoDB. Il programma di conversione dei dati è quasi completo ma necessita ancora di qualche ritocco.
-* Commento di Simone:
+* Commento di Simone: mi sono occupato della creazione del documento Users in MongoDB, oltre alla stesura del codice per la ricerca di tutti i permessi utenti (Freemium/Premium) e dei permessi di un singolo utente. Purtroppo, ho perso molto tempo nello scrivere codice in file inesistenti, oppure usando metodologie errate, per cui non sono riuscito a integrare anche le API per il Login utente e la registrazione dello stesso (due funzionalità che avrei voluto terminare prima del secondo Sprint). 
