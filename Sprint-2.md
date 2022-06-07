@@ -12,7 +12,7 @@ In questo sprint abbiamo deciso di partire col recuperare le parti che non abbia
 
 Abbiamo fatto 2 suite di testing una per la connessione mongoose-atlas e una per le funzioni relativi alla autenticazione.
 
-  * I test per la connessione tra mongoose e atlas sono pochi ma
+  * I test per la connessione tra mongoose e atlas sono pochi perlopiù per il fatto che mongoose ha riscontrato alcuni problemi con jest. In particolare la connessione al database non è chiusa automaticamente alla fine dei test e ha richiesto debugging extra, infatti mongoose consiglia di [evitare l'utilizzo di jest](https://mongoosejs.com/docs/jest.html#:~:text=Testing%20Mongoose%20with%20Jest%20Jest%20is%20a%20JavaScript,server-side%20applications%20comes%20with%20a%20lot%20of%20caveats.) per varie ragioni. Questo ha portato ad una riscrittura dei processi di connessione e disconnessione dal database. 
   * I test per la la gestione utenti sono stati fatti principalmente per verificare i possibili problemi lato registrazione e login di un nuovo utente, principalmente usando indirizzi email, username o password errati. 
 
 # Sprint review 
