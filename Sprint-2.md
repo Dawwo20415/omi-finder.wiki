@@ -6,7 +6,7 @@ L'obbiettivo del secondo sprint è quello di ottenere un prodotto funzionante ch
 
 In questo sprint abbiamo deciso di partire col recuperare le parti che non abbiamo completato nel precedente Sprint e successivamente di concentrarci sulla integrazione dei vari elementi per poter costruire un prodotto funzionante. Il focus factor dello scorso sprint è stato del 70%, che in retrospettiva non è male. Lo scorso sprint abbiamo utilizzato un approccio conservativo allocandogli solo 50 story points, pensando di poi andare meglio nel secondo. Il risultato di 35 story points completati ci ha colpito ed è stato inaspettato, abbiamo capito immediatamente di dover cambiare approccio per questo sprint dato che abbiamo 70 story points da completare. Abbiamo quindi rivisto le task e rivalutato priorità e valori arrivando al backlog attuale. 
 
- + [Sprint Backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit#gid=1899345561)
+ + [Sprint Backlog e Burndown chart](https://docs.google.com/spreadsheets/d/1Qu7_hG1FxjOxss7ISELOj3r5xsttFbxC5xlC36UV1Bc/edit?usp=sharing)
 
 # Test cases 
 
