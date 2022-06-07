@@ -10,7 +10,9 @@ In questo sprint abbiamo deciso di partire col recuperare le parti che non abbia
 
 # Test cases 
 
-Inserire link allo spreadsheet dei test cases per lo sprint
+Abbiamo fatto 2 suite di testing una per la connessione mongoose-atlas e una per le funzioni relativi alla autenticazione.
+
+  * I test per la connessione tra mongoose e atlas sono pochi ma
 
 # Sprint review 
 
