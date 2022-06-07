@@ -14,7 +14,7 @@ Inserire link allo spreadsheet dei test cases per lo sprint
 
 # Sprint review 
 
-Durante lo sprint abbiamo aggiunto 2 task (T30 e T34) non previste  
+Durante lo sprint abbiamo aggiunto 2 task (T30 e T34) non previste. Il risultato ottenuto alla fine dello sprint è molto positivo, alcune parti non sono state implementate a causa della mancanza di tempo ma in generale gli obiettivi che erano stati prefissati sono stati raggiunti. Alcune parti che probabilmente devono essere riviste in futuro se si vuole migliorare ulteriormente l'applicazione sono l'integrazione del servizio di pagamento Stripe, qualche rifiniturà al processo di autenticazione (cambio password, token, recupero password, ecc...), ma oltre a questo non ci sono particolari lacune.
 
 # Product backlog refinement
 
