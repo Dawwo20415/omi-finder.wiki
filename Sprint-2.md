@@ -1,10 +1,12 @@
 # Goal
 
-inserire breve descrizione del goal dello sprint
+L'obbiettivo del secondo sprint è quello di ottenere un prodotto funzionante da poter mostrare alla fine del corso
 
 # Sprint Planning 
 
-Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
+In questo sprint abbiamo deciso di partire col recuperare le parti che non abbiamo completato nel precedente Sprint e successivamente di concentrarci sulla integrazione dei vari elementi per poter costruire un prodotto funzionante.
+
+ + inserire link allo Sprint Backlog con
 tabella e burndown chart
 
 # Test cases 
@@ -21,5 +23,4 @@ Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
 # Sprint retrospective 
 
-Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione
-di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
+Purtroppo per mancanza di tempo materiale non siamo stati in grado di integrare il sistema di pagamento di stripe ma siamo riusciti a costruire un prodotto che fornisce il servizio inizialmente inteso tramite API, permette di testare la funzione di base tramite sito web e la registrazione ed autenticazione degli utenti.
