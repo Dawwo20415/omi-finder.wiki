@@ -14,11 +14,11 @@ Inserire link allo spreadsheet dei test cases per lo sprint
 
 # Sprint review 
 
-Durante lo sprint abbiamo aggiunto 2 task (T30 e T34) non previste. Il risultato ottenuto alla fine dello sprint è molto positivo, alcune parti non sono state implementate a causa della mancanza di tempo ma in generale gli obiettivi che erano stati prefissati sono stati raggiunti. Alcune parti che probabilmente devono essere riviste in futuro se si vuole migliorare ulteriormente l'applicazione sono l'integrazione del servizio di pagamento Stripe, qualche rifiniturà al processo di autenticazione (cambio password, token, recupero password, ecc...), ma oltre a questo non ci sono particolari lacune.
+Il risultato ottenuto alla fine dello sprint è molto positivo, alcune parti non sono state implementate a causa della mancanza di tempo ma in generale gli obiettivi che erano stati prefissati sono stati raggiunti. Alcune parti che probabilmente devono essere riviste in futuro se si vuole migliorare ulteriormente l'applicazione sono l'integrazione del servizio di pagamento Stripe, qualche rifiniturà al processo di autenticazione (cambio password, token, recupero password, ecc...), ma oltre a questo non ci sono particolari lacune.
 
 # Product backlog refinement
 
-Commentare aspetti rilevanti del meeting e variazioni al product backlog
+Il tasso di completamento dello sprint 1 ed il quantitativo di lavoro ancora da fare erano chiara indicazione che il progetto aveva bisogno di una revisione completa, quindi abbiamo ridefinito le task associate per essere meno ambiziose e più specifiche, anche grazie alla conoscenza acquisita sui sistemi del software nello sprint 1. A parte T30 e T34, che sono stati aggiunti dopo la sessione di planning in concomitanza con le lezioni sugli argomenti rispettivi, le task da T23 a T35 sono conseguenza delle informazioni che abbiamo ottenuto dallo sprint 1. 
 
 # Sprint retrospective 
 
