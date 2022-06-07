@@ -5,6 +5,7 @@ Il frontend ha diverse pagine:
 - le pagine di login, registrazione, recupero password (ancora non funzionante) e area privata (non contiene nulla per il momento)
 - la pagina di documentazione
 - la mappa non ancora implementata
+
 Lato database è stato utilizzato MongoDB e per quanto riguarda il backend è stato interamente sviluppato con node.js con vanilla Javascript e utilizzando mongoose insieme a express.js.
 I test sono stati fatti utilizzando Jest.
 Il deploy viene fatto in automatico su Heroku.
